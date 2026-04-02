@@ -1,4 +1,4 @@
-让 Python 脚本原生支持 HTTPS# Paintstorm Studio 数码荔枝正版特惠：买断永久授权、GPU 加速、全平台可用
+# 让 Python 脚本原生支持 HTTPS# Paintstorm Studio 数码荔枝正版特惠：买断永久授权、GPU 加速、全平台可用
 
 喜欢画画、或者正在找 CSP/SAI 平替的朋友，可以停一下——有款软件叫 **Paintstorm Studio**，主打画笔系统极度自由、一次买断终身免费更新，在国内一直算是"懂行人才知道"的小众神器。现在数码荔枝把它引进来了，人民币直接付款，价格也比官方便宜不少。
 
